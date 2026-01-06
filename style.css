@@ -1,0 +1,303 @@
+/* Positionering samt stil för mina titlar överst på sidan */
+h1 {
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700; 
+    font-size: 3rem;
+}
+
+/* ändringar för att passa in min logo bättre */
+.logo img {
+    width: 200px;  
+    height: auto; 
+}
+
+/* centrerar citatet samt ger den en kursiv stil */
+p.quote {
+    text-align: center;
+    font-style: italic;
+    font-size: 1.5rem;      
+    line-height: 1.4;       
+    margin-bottom: 20px; 
+}
+
+/* Fixar min gröna bakgrund */
+.green-box {
+    background-color: green; 
+    color: white;            
+    padding: 20px;          
+    border-radius: 10px;     
+    display: block;          
+}
+
+/* Lägger mina två länkar uppe i högre hörnet, samt stylar dem och piffar till dem
+med hover effect och sånt */
+.top-links {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    text-decoration: none; /* tar bort understrykning */
+}
+
+.top-link {
+    border: 2px solid #ffffff;
+    display: inline-block;
+    padding: 10px 22px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: rgb(201, 20, 20); 
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.2s ease;
+}
+
+.top-link:hover {
+    color: #ffffff;
+}
+
+.top-link.secondary {
+    color: rgb(201, 20, 20); 
+    border: 2px solid #ffffff;
+}
+
+.top-link.secondary:hover {
+    color: #ffffff;
+}
+
+/* Positionerar de 3 länkarna under den gröna rutan så dem är bredvid varandra */
+.link-row {
+    display: flex;
+    justify-content: center;
+    gap: 400px;                    
+}
+
+/* Vidare styling för mina 3 länkar */
+.bottom-link {
+    background-color: #D2B48C;    
+    color: rgb(201, 20, 20);                
+    text-decoration: none;        
+    padding: 10px 40px;           
+    border-radius: 8px;           
+    text-align: center;
+    display: inline-block;        
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+}
+
+/* Styling och positionering på min nyhetsruta */
+.news-box,
+.main-images {
+    width: 50%;
+    box-sizing: border-box;
+    
+}
+
+.news-box {
+    background-color: rgb(240, 120, 120); 
+    float: left;
+    text-align: center;
+    border-radius: 10px;
+    min-height: 800px;
+}
+
+/* Positionering och proportionering för mina bilder på startsidan */
+.main-images {
+    display: flex;             /* gör bilderna sida vid sida */
+    justify-content: center;   
+    gap: 20px;                 /* mellanrum mellan bilderna */
+    margin-top: 30px;          
+}
+
+.main-images img {
+    width: 45%;                
+    height: auto;              
+    max-height: 400px;         
+    object-fit: cover;         
+    border-radius: 10px;
+}
+
+.news-box p,
+.small-text {
+    font-family: 'Roboto', sans-serif; 
+    font-size: 0.9rem;                
+    line-height: 1.6;                 
+    color: #333;                     
+    margin-bottom: 30px;              
+}
+
+/* Tillbaka länken */
+.back-link {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+    padding: 15px 25px 15px 35px;
+    background-color: #1f4d2b; 
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* pilspetsen på min tillbaka länk */
+.back-link::before {
+    content: "";
+    position: absolute;
+    left: -20px;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 25px solid transparent;
+    border-bottom: 25px solid transparent;
+    border-right: 20px solid #1f4d2b;
+}
+
+.news-header {
+    display: flex;
+    align-items: center; 
+    gap: 15px; 
+    margin-bottom: 20px; 
+}
+
+/* schema.html */
+/* Centrerar positionen för bilden på schemat */
+.fotboll-schema {
+    display: flex;
+    justify-content: center;                   
+}
+
+
+/* priser.html */
+.price-container {
+    display: flex;
+    justify-content: center;
+    gap: 100px;              
+    margin-top: 50px;
+}
+
+/* Boxarna där pris och medlemskap ska stå */
+.price-box {
+    background-color: rgb(240, 120, 120);
+    padding: 30px;
+    width: 450px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: 'Roboto', sans-serif;
+}
+
+.price-box h2 {
+    margin-bottom: 15px;
+}
+
+.price-box .price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1f4d2b;
+    margin-top: 20px;
+}
+
+/* kontakt.html */
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;        /* centrerar listan */
+    width: fit-content;
+}
+
+.contact-person {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contact-person img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.contact-text h3 {
+    font-size: 1.4rem;
+    margin: 0 0 5px 0;
+}
+
+.contact-text p {
+    font-size: 1.1rem;
+    margin: 3px 0;
+}
+
+/* kontakt.html - sociala median */
+.social-links {
+    position: absolute;
+    left: 75%;
+    top: 70%;
+    transform: translateY(-50%);
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-links a {
+    font-size: 7rem;
+    color: #000;          
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    color: #1a8f3a;       
+}
+
+/* faq.html */
+.faq-item {
+    background-color: rgb(240, 120, 120);
+    padding: 30px;
+    width: 450px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: 'Roboto', sans-serif;
+}
+
+.faq-item summary {
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-answer {
+    margin-top: 12px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f3f3f3;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* om-klubben.html fortsättning... */
+.historic-image {
+    display: flex;
+    align-items: center;        
+    justify-content: center;    
+    margin-left: 30px;          
+}
+
+.historic-image img {
+    max-height: 90vh;           
+    width: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Bakgrund för alla sidor */
+body {
+    background-color: #f8f4e3; 
+}
