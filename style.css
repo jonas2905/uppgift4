@@ -53,6 +53,8 @@ med hover effect och sånt */
     border: 2px solid #ffffff;
 }
 
+/* fick ändra färg på top länkarna här på detta sätt så att webbläsaren också förstod
+vad som skulle ändras */
 .top-link,
 .top-link:link,
 .top-link:visited,
