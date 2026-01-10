@@ -45,24 +45,17 @@ med hover effect och sånt */
     padding: 10px 22px;
     font-size: 1.1rem;
     font-weight: bold;
-    color: rgb(201, 20, 20); 
+    color: #ffffff; 
     text-decoration: none;
     border-radius: 25px;
     transition: all 0.2s ease;
 }
 
-.top-link:hover {
-    color: #ffffff;
-}
-
 .top-link.secondary {
-    color: rgb(201, 20, 20); 
+    color: #ffffff; 
     border: 2px solid #ffffff;
 }
 
-.top-link.secondary:hover {
-    color: #ffffff;
-}
 
 /* Positionerar de 3 länkarna under den gröna rutan så dem är bredvid varandra */
 .link-row {
