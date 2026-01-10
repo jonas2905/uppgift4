@@ -36,7 +36,6 @@ med hover effect och sånt */
     position: absolute;
     top: 20px;
     right: 20px;
-    text-decoration: none; /* tar bort understrykning */
 }
 
 .top-link {
@@ -44,16 +43,23 @@ med hover effect och sånt */
     display: inline-block;
     padding: 10px 22px;
     font-size: 1.1rem;
-    font-weight: bold;
-    color: #ffffff; 
+    font-weight: bold; 
     text-decoration: none;
     border-radius: 25px;
     transition: all 0.2s ease;
 }
 
-.top-link.secondary {
-    color: #ffffff; 
+.top-link.secondary { 
     border: 2px solid #ffffff;
+}
+
+.top-link,
+.top-link:link,
+.top-link:visited,
+.top-link:hover,
+.top-link:active {
+    color: #ffffff;
+    text-decoration: none;
 }
 
 
